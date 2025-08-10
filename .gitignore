@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Env
+.env
+
+# Airflow logs and local state
+logs/
+*airflow*/logs/
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
